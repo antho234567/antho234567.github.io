@@ -1,0 +1,79 @@
+        body {
+            font-family: cursive;
+            margin: 0; padding: 0;
+            background-color: #3a3a3a;
+            color: #2e2e2e;
+        }
+        header {
+            background-color: #008080;
+            color: rgb(139, 138, 138);
+            padding: 2rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #006666;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #004d4d;
+        }
+        section {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 1rem 2rem;
+            background-color: #9c9c9c;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #008080;
+        }
+        ul {
+            list-style: square inside;
+        }
+        .galeria {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .galeria img {
+            width: 150px;
+            height: 200px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #008080;
+            color: grey;
+            margin-top: 3rem;
+        }
+        @media (max-width: 600px) {
+            .galeria {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                padding: 1rem;
+            }
+        }
+.cars{
+    display: flex;
+    width: 250;
+    height: 200;
+}
+.nav{
+    justify-content: left;
+    display: flex; 
+    width: 100px;
+}
